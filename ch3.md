@@ -9,4 +9,5 @@
 
 # Shadowing
 - Essentially when you declare a new variable memory without changing the name/address of where the memory is stored (a mut variable), the compiler compiles top down, so if 0x1 is set to 5 and then later its multiplied and still referencing the same name/memory, the compiler uses the value of 0x1 is 25. If this name is referenced throughout the code, the value it takes on is the one that comes after it (it shadows it)
-- Constants are primitives,  
+- Constants are primitives that never change and variables take on two forms, a variable that is non mutatable can always be multipled by itself or a fraction of itself, or added or subtracted to itself (can modify via scale using let, variables are scalable, but cannot change form entirely), mutable variables can be replaced and the type can be changed. non-mutable variables (cannot) change type once set
+- You can also shadow via scope where depending on the brackets where the variable is declared<ONLY LET ALLOWS YOU TO CHANGE THE VAL OF AN UNMUTABLE VAL SO MEMORY INJECTION MUST BE DONE IN THE FORM OF AN EXPRESSION USING LET RATHER THAN JUST MODIFYING THE VALUE IN MEMORY SINCE EACH TIME THE VARIABLE IS DECLARED IT CHANGES TYPE>
